@@ -1,0 +1,17 @@
+{
+  "name": "dat-log-event-taxonomy-tracking",
+  "displayName": "Designing Clean Product Analytics Event Taxonomies and Schemas (Thiết kế hệ thống phân loại sự kiện (Event Taxonomy) và Schema phân tích sản phẩm)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dat-log-event-taxonomy-tracking",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Designing Clean Product Analytics Event Taxonomies and Schemas | Thiết kế hệ thống phân loại sự kiện (Event Taxonomy) và Schema phân tích sản phẩm - Thiết kế kế hoạch tracking nhất",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dat-log-event-taxonomy-tracking (Thiết kế hệ thống phân loại sự kiện (Event Taxonomy) và Schema phân tích sản phẩm) to my current task",
+    "Validate inputs and checklist for dat-log-event-taxonomy-tracking"
+  ]
+}
